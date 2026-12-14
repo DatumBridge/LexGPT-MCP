@@ -1,0 +1,17 @@
+.git
+.venv
+venv
+env
+.env
+.env.local
+__pycache__
+*.pyc
+.pytest_cache
+.cursor
+.vscode
+.idea
+token.json
+*.md
+!README.md
+!registry_docs/
+!registry_docs/*.md
